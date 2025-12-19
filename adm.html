@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>ADM TPV</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="fundo">
+
+  <div class="box grande">
+    <img src="img/adm.png" class="logo">
+
+    <h2>Controle de Entrada</h2>
+
+    <div id="scanner"></div>
+
+    <input id="codigoManual" placeholder="Código do ingresso">
+    <button id="btnBuscar">OK</button>
+
+    <div id="resultado" class="hidden">
+      <p>Nome: <strong id="nomeCliente"></strong></p>
+      <p>Código: <strong id="codigoIngresso"></strong></p>
+      <p>Quantidade: <strong id="quantidadeIngresso"></strong></p>
+
+      <button id="btnLiberar">Liberar Entrada</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/html5-qrcode"></script>
+  <script type="module" src="js/adm.js"></script>
+</body>
+</html>

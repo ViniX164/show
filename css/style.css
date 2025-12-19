@@ -1,0 +1,193 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FUNDO */
+body.fundo {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* CAIXA PRINCIPAL */
+.box {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  width: 420px;
+  max-width: 100%;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.box.grande {
+  width: 480px;
+}
+
+/* LOGO */
+.logo {
+  width: 130px;
+  margin-bottom: 15px;
+}
+
+/* TITULOS */
+h2 {
+  margin-bottom: 20px;
+  color: #203a43;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #203a43;
+}
+
+/* BOTÕES */
+button {
+  width: 100%;
+  padding: 14px;
+  background: #203a43;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  background: #2c5364;
+  transform: scale(1.02);
+}
+
+/* TOTAL */
+p {
+  margin: 12px 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+/* QR CODE */
+.qr-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#areaQR {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.codigo-grande {
+  background: #203a43;
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* STATUS */
+.status {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #4caf50;
+  font-size: 1.1rem;
+}
+
+/* RESULTADO ADM */
+#resultado {
+  margin-top: 20px;
+  text-align: left;
+}
+
+#resultado p {
+  margin-bottom: 8px;
+}
+
+/* ESCONDER */
+.hidden {
+  display: none;
+}
+
+/* SCANNER */
+#scanner {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+/* ========================= */
+/* RESPONSIVO */
+/* ========================= */
+
+@media (max-width: 900px) {
+  .box,
+  .box.grande {
+    width: 90%;
+  }
+}
+
+@media (max-width: 600px) {
+  body.fundo {
+    padding: 10px;
+  }
+
+  .box {
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  input,
+  button {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+  .qr-container {
+    flex-direction: column;
+  }
+
+  .codigo-grande {
+    font-size: 1.15rem;
+  }
+
+  .logo {
+    width: 110px;
+  }
+}
+
+@media (max-width: 400px) {
+  .codigo-grande {
+    font-size: 1rem;
+    padding: 10px 14px;
+  }
+}
